@@ -1,0 +1,8 @@
+{
+  "process": "invoice_status_update",
+  "version": 1,
+  "inputs": {"invno": "7C20LR30W83", "update": "Sended", "out": 3},
+  "tags": ["web", "observer"],
+  "active": true,
+  "parent_id": null
+}

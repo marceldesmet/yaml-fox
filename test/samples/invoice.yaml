@@ -1,0 +1,23 @@
+# Sample: an online invoice with lines and texts on several lines
+invoice:
+  invno: 7C20LR30W83
+  date: 2026-12-01
+  status: Processed
+  customer: {name: Fox and Co, country: BE, vat: BE0123456789}
+  lines:
+    - sku: B2
+      title: Juicer
+      qty: 1
+      price: 249.9
+    - sku: F10
+      title: 'Filter ( pack of 10 )'
+      qty: 2
+      price: 12.5
+  total: 274.9
+  note: |
+    Thank you for your order.
+    Delivery in 3 days.
+  terms: >-
+    Payment within 30 days,
+    no discount.
+  tracking: ~

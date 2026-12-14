@@ -1,0 +1,25 @@
+%YAML 1.2
+---
+# Sample: configuration of a web site ( nested mappings, lists, types )
+site:
+  name: Green shop
+  url: https://www.example.com/shop   # a URL: the ':' is not followed by a space
+  port: 8080
+  secure: true
+  opened: 2026-12-12
+  last_build: 2026-12-12T18:30:00
+  zip: "0012"
+  vat_rate: 21.0
+  maintenance: null
+languages: [fr, nl, en]
+payments:
+  - name: bank transfer
+    fee: 0
+  - name: credit card
+    fee: 1.5
+    brands: [visa, mastercard]
+mail:
+  smtp: smtp.example.com
+  port: 587
+  # credentials stay in ..\.seckeys.config, never in a YAML
+...

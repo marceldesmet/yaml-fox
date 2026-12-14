@@ -1,0 +1,31 @@
+# Visual FoxPro compiled and temporary files
+*.fxp
+*.FXP
+*.exe
+*.app
+*.dll
+*.tlb
+*.TLB
+*.vbr
+*.VBR
+*.err
+*.ERR
+*.tmp
+*.TMP
+*.log
+*.LOG
+FOXUSER.*
+
+# Backups ( name_suffix.BAK and old .prg.bak style )
+*.bak
+*.BAK
+*.bak_*
+
+# yaml.pjx and yaml.pjt are published ( the project of the repository )
+
+# Forms are kept: *.scx and *.sct are source in VFP
+
+# Others
+.vscode/
+.DS_Store
+Thumbs.db

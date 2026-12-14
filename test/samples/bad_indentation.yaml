@@ -1,0 +1,4 @@
+# error line 4: bad indentation
+a:
+    b: 1
+  c: 2

@@ -1,0 +1,14 @@
+# Sample: quoted texts, escapes and accents ( file in UTF-8 )
+plain: Café crème
+single_quoted: 'it''s a test'
+double_quoted: "tab\there, new\nline, quote \" and backslash \\"
+colon: "key: value"
+hash: "not # a comment"
+yes_text: 'yes'
+number_text: "12"
+empty: ""
+unicode: "été"
+list_of_texts:
+  - "- dash first"
+  - "[brackets]"
+  - plain item

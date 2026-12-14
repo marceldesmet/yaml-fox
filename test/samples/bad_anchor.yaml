@@ -1,0 +1,2 @@
+# error line 2: anchors are refused
+a: &x 1

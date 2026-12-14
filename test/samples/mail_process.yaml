@@ -1,0 +1,18 @@
+# Sample: a mail process as planned ( later phase, parse only here )
+process: order_mail
+version: 1
+title: Send the order confirmation and log it
+hosts: [web]
+inputs:
+  orderno: {type: string, required: true}
+  language: {type: string, values: [fr, nl, en], default: fr}
+steps:
+  - id: check
+    action: require
+    with: {fields: orderno}
+  - id: log
+    action: log
+    when: language != "en"
+    with:
+      message: "Mail for order $orderno in $language"
+      level: info
